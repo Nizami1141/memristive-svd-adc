@@ -1,0 +1,28 @@
+MSVD Python reconstruction and ADC policy study, December 2026
+
+This project includes an independent Python implementation based on the public
+MATLAB simulation by Chenchen Ding et al., Memristive singular value decomposition,
+Nature Communications 17, 8006 (2026), https://doi.org/10.1038/s41467-026-76272-2.
+Upstream: https://github.com/Dchenc12/memristive_svd/tree/1594ed9f612f94b9bfec8c9fac8600c94b468878
+See LICENSE (Apache License 2.0). The Python code is modified from the algorithm
+in the repository. All policy, statistical and verification code is new.
+The upstream authors did not create or endorse this reconstruction.
+
+Data in proposal.npz (feature matrices only, without labels)
+* Iris, R. A. Fisher, UCI https://doi.org/10.24432/C56C76, CC BY 4.0.
+  Array dataX from data/iris_data.mat in the above repository, already centered,
+  converted from column-major MATLAB doubles to a NumPy array. No further centering.
+* Breast Cancer Wisconsin (Diagnostic), W. Wolberg, W. Street, O. Mangasarian
+  and N. Street, UCI https://doi.org/10.24432/C5DW2B, CC BY 4.0.
+  Feature columns from scikit-learn 1.10.0 datasets/data/breast_cancer.csv.
+* Optical Recognition of Handwritten Digits, E. Alpaydin and C. Kaynak,
+  UCI https://doi.org/10.24432/C50P49, CC BY 4.0. Test subset from
+  scikit-learn 1.10.0 datasets/data/digits.csv.gz. Converted to uint8.
+* Camera: Lav Varshney, CC0, scikit-image 0.26.0 data/camera.png, grayscale
+  pixels resized to 128 x 128 with Pillow bilinear resampling. This is the modern scikit-image camera,
+  which can differ from a legacy cameraman.tif.
+* Synthetic: generated from a specified spectrum at runtime.
+
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/publicdomain/zero/1.0/
+
